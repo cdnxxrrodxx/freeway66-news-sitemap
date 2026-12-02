@@ -2,27 +2,4 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
-  <url>
-    <loc>https://www.freeway66.com/trending-news/tiny-wing-vibrations-aircraft-drag-research</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Freeway66</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:53:44.162Z</news:publication_date>
-      <news:title>Could Tiny Wing Vibrations Help Aircraft Use Less Fuel?</news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.freeway66.com/trending-news/early-humans-keepsakes-stones-memory</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Freeway66</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:53:44.162Z</news:publication_date>
-      <news:title>Did Early Humans Keep Souvenirs? A New Study Explores Memory</news:title>
-    </news:news>
-  </url>
 </urlset>
