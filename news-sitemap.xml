@@ -2,4 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
+  <url>
+    <loc>https://www.freeway66.com/trending-news/google-gemini-billion-dollar-privacy-settlement</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Freeway66</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:11:04.876Z</news:publication_date>
+      <news:title>Google Agrees to $1 Billion Settlement Over Children&apos;s AI Privacy</news:title>
+    </news:news>
+  </url>
 </urlset>
